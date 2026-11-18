@@ -34,7 +34,7 @@ public class Filme {
             }
             public Filme(){}
 
-            @Overrride
+            @Override
             public String toString() {
                 return this.getTitulo() + "(" + this.getGenero().getNome() + ")";
             }
